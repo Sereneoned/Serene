@@ -96,6 +96,16 @@ category: 工程实战
 3. **省心预设，告别几十个参数**：在 **「回复节奏与安全」** 里提供三张大卡片一键切换——**🐢 超稳保守（新号推荐）**、**⚖️ 日常均衡（默认推荐）**、**⚡ 高效辅助（高频咨询）**，底层细粒度参数全部折叠进“进阶微调”；在 **「AI 性格与连接」** 里也内置了**自然熟人风 / 礼貌专业客服 / 极简干练风**三套一键语气模板。
 4. **内置零风险试玩区**：哪怕你连 DeepSeek / OpenAI 的 API Key 还没申请，打开 **「放心试玩与记录」**，就能直接用免费的本地模拟体验一键点击“① 模拟好友连发 3 句话”、“② 模拟对方问「报价 + 转账」”、“③ 模拟你自己插话接管”，先亲眼把整套保护机制跑通，全程绝不碰真实微信。
 
+### 新增：云端 API 与本地免费小模型（Ollama）一键切换
+不想花钱充 API、或者希望聊天记录 100% 留在自己电脑上？在控制台 **「AI 性格与连接」** 里现已支持四张模式卡片一键热切：**☁️ 云端大模型 API / 💻 本地免费小模型（Ollama） / 📚 Dify 知识库 / 🧪 免费模拟体验**：
+
+![WeChat 4.x AI 智能助理本地免费小模型（Ollama）一键配置面板](/images/posts/wechat-ai-autoresponder-local-model.webp)
+
+针对普通用户跑本地小模型最常踩的坑，后端和前端都提前填平了：
+- **官网直链 + 一键托管**：面板顶部直接提供 **[Ollama 官网下载直链](https://ollama.com/download)**，自动检测本机 Ollama 状态，支持页面内**一键静默启动 `ollama serve`**、**一键后台下载推荐中文小模型**（`qwen3.5:4b` / `qwen3:8b` / `gemma4:e4b` / `qwen2.5:3b`）并显示断点续传进度条；
+- **防泄露“内心戏” + 防代理 502**：默认发送 `"think": false` 关闭慢思考提速 3–5 倍（旧版自动平滑回退），全局正则双层剥离 `<think>` / `<|think|>` 标签绝不把推理过程发进微信；访问 `127.0.0.1` 强制绕过系统代理彻底消灭 Clash 502 报错；
+- **💬 试聊一句实时验货**：选完云端或本地模型后直接在页面发一句测试消息，亲眼看真实回复语气和耗时，全程不碰微信。完整安装、按内存选型与 C 盘改存 D 盘指南见仓库内的 **[本地免费小模型保姆级教程](https://github.com/Sereneoned/wechat-ai-autoresponder/blob/main/docs/LOCAL_MODEL_GUIDE.md)**。
+
 ---
 
 ## 四、 5 分钟快速上手与真实部署建议
@@ -128,8 +138,9 @@ cd wechat-ai-autoresponder
 
 ## 五、 开源仓库与配套项目
 
-项目采用宽松的 **MIT 开源协议**，全套 17 项核心引擎、频控、熔断、脱敏与 API 自动化测试均已通过，欢迎 Star、提 Issue 或 PR 一起打磨：
+项目采用宽松的 **MIT 开源协议**，全套 21 项核心引擎、本地模型思考清洗、频控、熔断、脱敏与 API 自动化测试均已通过，欢迎 Star、提 Issue 或 PR 一起打磨：
 
 - **GitHub 主仓库**：[https://github.com/Sereneoned/wechat-ai-autoresponder](https://github.com/Sereneoned/wechat-ai-autoresponder)
 - **Gitee 国内镜像**：[https://gitee.com/Sereneoned/wechat-ai-autoresponder](https://gitee.com/Sereneoned/wechat-ai-autoresponder)
+- **本地免费小模型教程（Ollama）**：[https://github.com/Sereneoned/wechat-ai-autoresponder/blob/main/docs/LOCAL_MODEL_GUIDE.md](https://github.com/Sereneoned/wechat-ai-autoresponder/blob/main/docs/LOCAL_MODEL_GUIDE.md)
 - **配套微信 4.x 本地只读插件**：[https://github.com/Sereneoned/wechat-readonly-mcp](https://github.com/Sereneoned/wechat-readonly-mcp)

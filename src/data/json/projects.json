@@ -1,5 +1,27 @@
 [
 	{
+		"key": "wechat-ai-autoresponder",
+		"title": "wechat-ai-autoresponder",
+		"summary": "面向微信 4.x（Weixin.exe）的零 Hook AI 智能辅助回复系统：支持云端 API 与本地免费小模型（Ollama）一键切换、4 阶段拟人延迟、4 级频控与 4 大保命熔断，自带 Apple 液态玻璃零黑话中文控制台。",
+		"category": "ai-tools",
+		"phase": "shipped",
+		"technologies": [
+			"Python",
+			"FastAPI",
+			"WeChat 4.x",
+			"Ollama",
+			"DeepSeek",
+			"Windows UIA"
+		],
+		"icon": "material-symbols:auto-awesome-outline-rounded",
+		"cover": "/assets/projects/wechat-ai-autoresponder.webp",
+		"coverAlt": "wechat-ai-autoresponder 零 Hook 微信 4.x AI 智能助理视觉图",
+		"featured": true,
+		"website": "https://sereneoned.github.io/Serene/posts/wechat-ai-autoresponder/",
+		"repository": "https://github.com/Sereneoned/wechat-ai-autoresponder",
+		"year": "2026"
+	},
+	{
 		"key": "omni-im-readonly-mcp",
 		"title": "omni-im-readonly-mcp",
 		"summary": "个人版三合一严格只读 IM MCP：零公司管理员打通微信 4.x + QQ + 飞书，支持跨平台检索、云文档直读与离线语音转写。",
