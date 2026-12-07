@@ -1,5 +1,27 @@
 [
 	{
+		"key": "antigravity-auto-reveal-explorer",
+		"title": "antigravity-auto-reveal-explorer",
+		"summary": "面向 Google Antigravity（Windows）的零依赖后台 Hooks 插件：补齐 Codex 同款资源管理器定位体验，支持回合结束汇总多选高亮、脚本交付物捕获与默认后台静默最小化防抢焦点。",
+		"category": "ai-tools",
+		"phase": "shipped",
+		"technologies": [
+			"Python",
+			"Antigravity Hooks",
+			"Win32 COM",
+			"Shell32",
+			"PowerShell",
+			"Windows 11"
+		],
+		"icon": "material-symbols:folder-open-outline-rounded",
+		"cover": "/assets/projects/antigravity-auto-reveal-explorer.webp",
+		"coverAlt": "antigravity-auto-reveal-explorer 后台静默自动打开资源管理器视觉图",
+		"featured": true,
+		"website": "https://sereneoned.github.io/Serene/posts/antigravity-auto-reveal-explorer/",
+		"repository": "https://github.com/Sereneoned/antigravity-auto-reveal-explorer",
+		"year": "2026"
+	},
+	{
 		"key": "wechat-ai-autoresponder",
 		"title": "wechat-ai-autoresponder",
 		"summary": "面向微信 4.x（Weixin.exe）的零 Hook AI 智能辅助回复系统：支持云端 API 与本地免费小模型（Ollama）一键切换、4 阶段拟人延迟、4 级频控与 4 大保命熔断，自带 Apple 液态玻璃零黑话中文控制台。",
