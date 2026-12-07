@@ -81,11 +81,11 @@ if (typeof avatarAsset !== "string") {
         <div class="m3-profile__name notranslate" translate="no">{config.name}</div>
         <div class="m3-profile__accent"></div>
         <div class="m3-profile__bio notranslate" translate="no">{config.bio}</div>
-        <div class="m3-profile__links flex flex-wrap gap-2 justify-center mb-1">
+        <div class={config.links.length > 1 ? "m3-profile__links m3-profile__links--grid mb-1" : "m3-profile__links flex justify-center mb-1"}>
             {config.links.length > 1 && config.links.map(item =>
                 <Tooltip label={item.name} placement="top" client:load>
-                    <IconButton href={item.url} target="_blank" rel="me" label={item.name}>
-                        <Icon icon={item.icon} class="text-[1.5rem]"></Icon>
+                    <IconButton href={item.url} target="_blank" rel="me" label={item.name} size="xsmall">
+                        <Icon icon={item.icon} class="text-[1.2rem]"></Icon>
                     </IconButton>
                 </Tooltip>
             )}
@@ -144,6 +144,13 @@ if (typeof avatarAsset !== "string") {
 		margin: 0 0 var(--m3e-space-3)
 		line-height: 1.5
 		transition: color var(--m3e-duration-short) var(--m3e-easing-standard)
+
+	&__links--grid
+		display: grid
+		grid-template-columns: repeat(6, minmax(0, 1fr))
+		gap: 0.25rem
+		justify-items: center
+		align-items: center
 
 :global(html.motion-reduced) .m3-profile__avatar-frame,
 :global(html.motion-reduced) .m3-profile__avatar-frame:hover

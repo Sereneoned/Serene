@@ -46,14 +46,24 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://gitee.com/Sereneoned",
 		},
 		{
+			name: "博客园",
+			icon: "cnblogs",
+			url: "https://www.cnblogs.com/Sereneoned",
+		},
+		{
 			name: "YouTube",
 			icon: "fa7-brands:youtube",
 			url: "https://www.youtube.com/channel/UCeBNxfWUhXemeL8WdYFO2RA",
 		},
 		{
-			name: "博客园",
-			icon: "cnblogs",
-			url: "https://www.cnblogs.com/Sereneoned",
+			name: "X",
+			icon: "fa7-brands:x-twitter",
+			url: "https://x.com/Sereneoned",
+		},
+		{
+			name: "TikTok",
+			icon: "fa7-brands:tiktok",
+			url: "https://www.tiktok.com/@sereneoned",
 		},
 		{
 			name: "Telegram",
