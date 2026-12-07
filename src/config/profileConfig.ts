@@ -46,9 +46,9 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://gitee.com/Sereneoned",
 		},
 		{
-			name: "稀土掘金",
-			icon: "simple-icons:juejin",
-			url: "https://juejin.cn/user/3665153257923355",
+			name: "YouTube",
+			icon: "fa7-brands:youtube",
+			url: "https://www.youtube.com/channel/UCeBNxfWUhXemeL8WdYFO2RA",
 		},
 		{
 			name: "博客园",
