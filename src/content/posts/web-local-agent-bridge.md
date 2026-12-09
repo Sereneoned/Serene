@@ -13,6 +13,8 @@ tags:
 category: 工程实战
 ---
 
+> **🚀 v3.1.0 重磅更新（2026-12-09）**：现已升级至 **Codex 级满配本地运行时（27 项工具 + 通用 Stdio MCP 总线）**！新增多文件 `apply_patch` 与写后 50ms 自动语法校验（Auto-Lint）、`code_outline` Repo Map 与 `project_context`、常驻暖机 PowerShell 会话、非阻塞后台任务管理器（`start_task`/`task_logs`/`task_input`/`task_kill` + 实时流 `/live` + 进程树强杀 `/cancel`）、Windows 11 原生 WinRT OCR（`ocr_image`）、`mcp_list`/`mcp_call` 通用本地 MCP 总线、连续只读多线程并发 `/batch` + 45 KB 回传预算保护、硬盘持久化最近 30 批整轮回滚 Checkpoint 与工作区快捷书签，12/12 自动化测试全部通过。
+
 如果你是重度 AI 用户或开发者，大概率已经反复经历过这套令人抓狂的「死循环」：
 
 一边是 **Agent 客户端额度动辄见底**，高强度写两天代码、改几套工程或批量整理文档，月度/周度额度就亮红灯，干活干到一半被迫降级弱模型或者苦等冷却；  

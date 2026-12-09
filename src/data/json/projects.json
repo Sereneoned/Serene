@@ -2,16 +2,16 @@
 	{
 		"key": "web-local-agent-bridge",
 		"title": "web-local-agent-bridge",
-		"summary": "让网页端无限对话 AI 升级为本地全能桌面 Agent：零额外 API 费用，Chrome MV3 扩展 + 纯 Python 本地安全桥接，内置 16 项本机工具、1–2 轮批量自动闭环、系统目录护栏与 60 步一键撤销。",
+		"summary": "让网页端无限对话 AI 升级为 Codex 级全能本地桌面 Agent（v3.1）：零额外 API 费用，Chrome MV3 扩展 + 纯 Python 本地安全桥接，内置 27 项本机工具、通用 Stdio MCP 总线、多文件 apply_patch + 50ms Auto-Lint、暖机持久 Shell、后台任务、Win11 原生 OCR 与硬盘持久化 30 批整轮回滚。",
 		"category": "ai-tools",
 		"phase": "shipped",
 		"technologies": [
 			"Python",
 			"Chrome MV3",
-			"Local Bridge",
-			"ReAct Auto-Loop",
-			"16 Local Tools",
-			"PowerShell"
+			"27 Local Tools",
+			"MCP Bus",
+			"Warm Shell",
+			"Auto-Lint"
 		],
 		"icon": "material-symbols:terminal-rounded",
 		"cover": "/assets/projects/web-local-agent-bridge.webp",
