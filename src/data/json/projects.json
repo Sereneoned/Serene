@@ -1,5 +1,27 @@
 [
 	{
+		"key": "wewrapped",
+		"title": "WeWrapped · 微信年度报告",
+		"summary": "年底刷屏神器！双击 10 秒在自己电脑离线生成网易云级 2026 微信年度报告：个人年鉴、双人年鉴、群聊年度龙王榜三种玩法，内置治愈配乐与翻页礼花，手机扫码直接滑着看，还能导出 560 KB 离线单文件发给对象或微信群，没电脑也能点名字认领战绩卡、一键打码存图晒朋友圈！",
+		"category": "ai-tools",
+		"phase": "shipped",
+		"technologies": [
+			"WeChat 2026",
+			"Personal / Duo / Group",
+			"560KB Offline HTML",
+			"QR Mobile View",
+			"1-Click Blur",
+			"100% Local"
+		],
+		"icon": "material-symbols:auto-stories-outline-rounded",
+		"cover": "/assets/projects/wewrapped.webp",
+		"coverAlt": "WeWrapped 你的 2026 微信年度报告来了 封面视觉图",
+		"featured": true,
+		"website": "https://sereneoned.github.io/WeWrapped/",
+		"repository": "https://github.com/Sereneoned/WeWrapped",
+		"year": "2026"
+	},
+	{
 		"key": "web-local-agent-bridge",
 		"title": "web-local-agent-bridge",
 		"summary": "让网页端无限对话 AI 升级为 Codex 级全能本地桌面 Agent（v3.1）：零额外 API 费用，Chrome MV3 扩展 + 纯 Python 本地安全桥接，内置 27 项本机工具、通用 Stdio MCP 总线、多文件 apply_patch + 50ms Auto-Lint、暖机持久 Shell、后台任务、Win11 原生 OCR 与硬盘持久化 30 批整轮回滚。",
