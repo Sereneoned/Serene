@@ -1,5 +1,27 @@
 [
 	{
+		"key": "web-local-agent-bridge",
+		"title": "web-local-agent-bridge",
+		"summary": "让网页端无限对话 AI 升级为本地全能桌面 Agent：零额外 API 费用，Chrome MV3 扩展 + 纯 Python 本地安全桥接，内置 16 项本机工具、1–2 轮批量自动闭环、系统目录护栏与 60 步一键撤销。",
+		"category": "ai-tools",
+		"phase": "shipped",
+		"technologies": [
+			"Python",
+			"Chrome MV3",
+			"Local Bridge",
+			"ReAct Auto-Loop",
+			"16 Local Tools",
+			"PowerShell"
+		],
+		"icon": "material-symbols:terminal-rounded",
+		"cover": "/assets/projects/web-local-agent-bridge.webp",
+		"coverAlt": "web-local-agent-bridge 网页端 AI 升级本地全能 Agent 视觉图",
+		"featured": true,
+		"website": "https://sereneoned.github.io/Serene/posts/web-local-agent-bridge/",
+		"repository": "https://github.com/Sereneoned/web-local-agent-bridge",
+		"year": "2026"
+	},
+	{
 		"key": "antigravity-auto-reveal-explorer",
 		"title": "antigravity-auto-reveal-explorer",
 		"summary": "面向 Google Antigravity（Windows）的零依赖后台 Hooks 插件：补齐 Codex 同款资源管理器定位体验，支持回合结束汇总多选高亮、脚本交付物捕获与默认后台静默最小化防抢焦点。",
