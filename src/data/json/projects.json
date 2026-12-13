@@ -1,5 +1,27 @@
 [
 	{
+		"key": "douyin-readonly-mcp",
+		"title": "douyin-readonly-mcp · 抖音只读 AI 记忆",
+		"summary": "纯本地、严格只读的抖音桌面端与网页版 MCP 服务：一句话找回刷过忘了点赞的宝藏视频、自动分类整理几百条吃灰收藏夹、本地 SenseVoiceSmall 离线把长语音私信转文字，关掉抖音也能离线查好友备注与直播粉丝团；16 个工具零写入接口、不改客户端、不偷 Cookie。",
+		"category": "ai-tools",
+		"phase": "shipped",
+		"technologies": [
+			"Python",
+			"MCP (16 Tools)",
+			"LevelDB / V8",
+			"Chrome CDP",
+			"SenseVoiceSmall",
+			"100% Read-Only"
+		],
+		"icon": "material-symbols:video-library-outline-rounded",
+		"cover": "/images/douyin-readonly-mcp/cover.jpg",
+		"coverAlt": "douyin-readonly-mcp 给 AI 装上抖音记忆 封面视觉图",
+		"featured": true,
+		"website": "https://sereneoned.github.io/Serene/posts/douyin-readonly-mcp/",
+		"repository": "https://github.com/Sereneoned/douyin-readonly-mcp",
+		"year": "2026"
+	},
+	{
 		"key": "wewrapped",
 		"title": "WeWrapped · 微信年度报告",
 		"summary": "年底刷屏神器！双击 10 秒在自己电脑离线生成网易云级 2026 微信年度报告：个人年鉴、双人年鉴、群聊年度龙王榜三种玩法，内置治愈配乐与翻页礼花，手机扫码直接滑着看，还能导出 560 KB 离线单文件发给对象或微信群，没电脑也能点名字认领战绩卡、一键打码存图晒朋友圈！",
