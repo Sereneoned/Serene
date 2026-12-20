@@ -9,7 +9,7 @@ tags:
   - MCP
   - 多Agent
   - 开源实战
-category: 工程实战
+category: 自研开源
 ---
 
 之前在知乎、CSDN 和小红书发了三篇不同风格的短平快介绍，这篇留在自己的个人博客，把 `codex-agy-subagents` 的**真实动机、协议级踩坑、核心实现细节和完整上手指南**一次性讲透。

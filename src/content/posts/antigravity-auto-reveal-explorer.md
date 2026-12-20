@@ -10,7 +10,7 @@ tags:
   - 开源项目
   - 效率工具
   - Win32
-category: 工程实战
+category: 自研开源
 ---
 
 同时深度用过 **OpenAI Codex 桌面端** 和 **Google Antigravity（反重力）** 的朋友，大概率都有过一个特别微妙的落差感：

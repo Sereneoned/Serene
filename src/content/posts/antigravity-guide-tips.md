@@ -9,7 +9,7 @@ tags:
   - AI编程
   - 效率工具
   - 工具科普
-category: 工具科普
+category: 深度指南
 ---
 
 ## 引言：为什么现在值得把主力工作流迁进 Google Antigravity？

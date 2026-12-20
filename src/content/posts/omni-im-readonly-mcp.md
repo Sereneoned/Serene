@@ -11,7 +11,7 @@ tags:
   - Antigravity
   - SenseVoice
   - 开源实战
-category: 工程实战
+category: 自研开源
 ---
 
 前些天我开源了 [wechat-readonly-mcp](/Serene/posts/wechat-readonly-mcp/)，把本地微信 4.x 的聊天记录、接收文件、V2/WXGF 加密图片和离线语音转文字全都接进了 AI Agent。用起来确实很爽，但高强度跑了两天后，我立刻意识到一个更真实的痛点：

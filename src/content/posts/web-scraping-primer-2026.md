@@ -10,7 +10,7 @@ tags:
   - 数据采集
   - 工程架构
   - Node.js
-category: 工程实战
+category: 深度指南
 ---
 
 如果你在 2026 年打开搜索引擎学爬虫，前几页大概率还是十年前的老套路：`pip install requests bs4`，抓个静态电影榜单，加一句 `time.sleep(1)` 就算“入门成功”。

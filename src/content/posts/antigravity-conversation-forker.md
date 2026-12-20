@@ -9,7 +9,7 @@ tags:
   - MCP Apps
   - 对话分叉
   - 开源实战
-category: 工程实战
+category: 自研开源
 ---
 
 Google Antigravity 的命令行客户端 `agy` 原生自带了 `/fork` 命令，但在日常主力开发常用的 **Antigravity 桌面端（Desktop App）** 里，至今没有一个图形化的“按轮次分叉对话”按钮。

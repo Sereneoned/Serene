@@ -10,7 +10,7 @@ tags:
   - Windows自动化
   - DeepSeek
   - Dify
-category: 工程实战
+category: 自研开源
 ---
 
 前几天把支持微信 4.x 本地只读的 `wechat-readonly-mcp` 开源之后，后台和小红书私信里问得最多的问题几乎一模一样：

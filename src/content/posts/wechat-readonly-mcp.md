@@ -9,7 +9,7 @@ tags:
   - Antigravity
   - SenseVoice
   - 开源实战
-category: 工程实战
+category: 自研开源
 ---
 
 每天在 **Google Antigravity、Claude Code、Codex 或 Cursor** 里高频写代码、做科研和整理文档时，有一个绕不开的效率断层：

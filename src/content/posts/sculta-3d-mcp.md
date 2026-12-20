@@ -11,7 +11,7 @@ tags:
   - AI工具
   - 3D打印
   - 开源实战
-category: 开源实战
+category: 热点拆解
 ---
 
 你有没有试过让大模型（Claude / GPT / DeepSeek）帮你写脚本画一个能拿去 3D 打印的小零件、桌面手机支架或外壳？
