@@ -4,10 +4,10 @@ published: 2026-12-31
 description: "2026 年 11 月黄仁勋辞职放弃约 1.89 亿美元股权、11 天后全票复职且象征性砍至 1 美元底薪。剥开八卦，从公司治理、新加坡渠道与华盛顿政商监管三道闸门拆解背后的结构性真相。"
 category: "人物传记"
 tags: ["黄仁勋", "英伟达", "公司治理", "AI算力", "科技人物"]
-image: "/images/jensen-huang-bio/cover_16x9.jpg"
+image: "/images/jensen-huang-bio/cover_16x9.webp"
 ---
 
-![黄仁勋 11 天反转：三道失灵的闸门](/images/jensen-huang-bio/arch_16x9.jpg)
+![黄仁勋 11 天反转：三道失灵的闸门](/images/jensen-huang-bio/arch_16x9.webp)
 
 2026 年 11 月 12 日，执掌英伟达 **33 年**的黄仁勋宣布辞职，放弃约 **1.89 亿美元**未归属股权。仅仅 **11 天**后的 11 月 23 日，董事会全票推翻决定，把他请回总裁与 CEO 席位。
 

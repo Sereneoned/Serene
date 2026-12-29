@@ -4,12 +4,12 @@ published: 2026-12-22
 description: "拆解 Leonxlnx/cinetic v3.0.0 的四阶段导演工作流、4 大适用场景、8 种电影级转场、改一词换配色玩法、安装命令与本地依赖边界。"
 tags: [Cinetic, AI视频, Agent, 动效设计, 开源工具]
 category: 热点拆解
-image: /images/cinetic-v3/cover_16x9.jpg
+image: /images/cinetic-v3/cover_16x9.webp
 ---
 
 做产品发布短片或技术科普动画时，最耗时间的往往不是写字幕，而是让每一幕都有明确的镜头动作、转场不生硬，且画面切换踩在配乐节拍上。`Leonxlnx/cinetic` 在 2026 年 12 月 16 日发布了 `v3.0.0`（截至 2026 年 12 月 22 日：`9,254` Stars、`591` Forks、代码采用 `MIT` 协议）。它不是一套死板模板，而是给编码 Agent 装上的**动态设计导演手册**：交付的不只有成片，还有随时能改的源码。
 
-![Cinetic v3.0.0 四阶段导演管线与上手边界](/images/cinetic-v3/arch_16x9.jpg)
+![Cinetic v3.0.0 四阶段导演管线与上手边界](/images/cinetic-v3/arch_16x9.webp)
 
 ## 一、它最适合用来做什么（4 大高频场景）
 

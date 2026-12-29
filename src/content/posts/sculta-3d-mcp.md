@@ -2,7 +2,7 @@
 title: "不用装近 1GB 的 Blender！12 月 GitHub 2.8 万星黑马 Sculta（原 Forma）实测：1.7MB 纯 Rust 让 AI 一句话画可 3D 打印模型"
 published: 2026-12-16
 description: "想让 AI 帮你建一个能直接 3D 打印的零件或桌面支架，难道非得先装 953MB 的 Blender 再硬啃动辄报错的 bpy 脚本？我实测了 12 月在 GitHub 飙升至 28,600+ Star 的纯 Rust 无头 3D 建模引擎 Sculta（原名 Forma）：核心仅 1.7MB（WASM 版约 0.8MB），无需独立显卡，本机 7ms 建成水密零破面外壳，3ms 直出四视图和工程蓝图，还自带 900 Token 极简 4 工具 MCP 服务！"
-image: /images/sculta-3d-mcp/cover.jpg
+image: /images/sculta-3d-mcp/cover.webp
 tags:
   - Sculta
   - 3D建模
@@ -36,7 +36,7 @@ category: 热点拆解
 
 我直接喂给它 4 组覆盖日常和工程高频需求的造型脚本——**五孔倒角机械法兰盘、中空倒角桌面传感器外壳、24 齿渐开线机械铜齿轮、一体化弯把陶瓷马克杯**——实测结果如下：
 
-![本机零显卡实测：Sculta 纯 Rust 引擎 4 组真实四视图直出](/images/sculta-3d-mcp/real_renders_16x9.jpg)
+![本机零显卡实测：Sculta 纯 Rust 引擎 4 组真实四视图直出](/images/sculta-3d-mcp/real_renders_16x9.webp)
 
 | 实测模型 | 本机纯 CPU 建模耗时 | 1024px 四视图零 GPU 渲染 | 尺寸工程蓝图 SVG | 水密性 & 非流形边检查 | 导出实测体积 (`.glb` / `.stl` / `.step`) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -57,7 +57,7 @@ category: 热点拆解
 
 看一眼它的四段式工作流就能明白它的底层哲学：
 
-![Sculta 零显卡 AI 3D 建模工作流（原 Forma）](/images/sculta-3d-mcp/architecture.jpg)
+![Sculta 零显卡 AI 3D 建模工作流（原 Forma）](/images/sculta-3d-mcp/architecture.webp)
 
 ### 1. 声明式管道语法 `Sculta-Pipe`：彻底告别脆弱顶点索引
 

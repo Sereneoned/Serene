@@ -2,7 +2,7 @@
 title: "不用月付百美元买 Pro！4 天暴涨 2.9 万星的 Freefall 实测：开源跨平台平替 OpenAI Skydive，动嘴让 AI 看屏操控电脑"
 published: 2026-12-19
 description: "OpenAI 发布 macOS 独占且绑定高价 Pro 订阅的语音控屏功能 Skydive 后，MIT 开源替代品 Freefall 上线 4 天飙升至 29,469+ Star、v0.3.0 安装包下载破 7.3 万。本文在 Windows 11 真机上实测了 Freefall 的体检、演练、193 条安全单测与 50 轮速度基准，并从源码拆解其 Rust/Swift 跨平台无抢鼠后台架构、2356 行安全闸门与 9 工具 MCP 服务。"
-image: /images/freefall-ai-agent/cover.jpg
+image: /images/freefall-ai-agent/cover.webp
 tags:
   - Freefall
   - AI Agent
@@ -70,7 +70,7 @@ freefall run --dry-run --provider fake:demo --decider local --text "search for J
 
 翻开仓库里的 770 个文件（包含 **226 个 Python 测试文件**、macOS Swift 原生工程与 Rust 跨平台工作区），就能一眼看出 Freefall 的四段式核心设计：
 
-![Freefall 零抢鼠语音控屏四段式架构](/images/freefall-ai-agent/architecture.jpg)
+![Freefall 零抢鼠语音控屏四段式架构](/images/freefall-ai-agent/architecture.webp)
 
 ### 1. macOS 原生 Swift + Windows / Linux 纯 Rust 客户端
 

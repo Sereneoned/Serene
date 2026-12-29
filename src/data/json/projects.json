@@ -14,7 +14,7 @@
 			"100% Read-Only"
 		],
 		"icon": "material-symbols:video-library-outline-rounded",
-		"cover": "/images/douyin-readonly-mcp/cover.jpg",
+		"cover": "/images/douyin-readonly-mcp/cover.webp",
 		"coverAlt": "douyin-readonly-mcp 给 AI 装上抖音记忆 封面视觉图",
 		"featured": true,
 		"website": "https://sereneoned.github.io/Serene/posts/douyin-readonly-mcp/",

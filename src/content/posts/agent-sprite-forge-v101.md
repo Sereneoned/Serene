@@ -4,7 +4,7 @@ published: 2026-12-29
 description: "梳理 0x0funky/agent-sprite-forge v1.0.1（2026-12-25）的单图拆动作流程、HD-2D/横版/俯视活地图 3 类单文件可玩游戏，以及 40/42 粉底修复与真实成本边界。"
 category: "热点拆解"
 tags: ["AI游戏开发", "SpriteForge", "独立游戏", "AIAgent", "开源项目"]
-image: "/images/agent-sprite-forge-v101/cover_16x9.jpg"
+image: "/images/agent-sprite-forge-v101/cover_16x9.webp"
 ---
 
 用生成式模型做 2D 游戏美术时，最大痛点从来不是“能不能画出第一张图”，而是**角色一致性崩溃、动画废帧率高、绿幕/粉底抠图残留，以及画完以后根本接不进引擎**。截至 2026 年 12 月 25 日，**0x0funky/agent-sprite-forge**（`v1.0.1`，2026-12-25 发布）在 GitHub 累计 **7,291 Stars**、**727 Forks**（`MIT` 协议），它用“Agent 技能 + 确定性 Python 后处理”给出了另一条更工程化的解法。
@@ -17,7 +17,7 @@ image: "/images/agent-sprite-forge-v101/cover_16x9.jpg"
 | **核心导出** | 单文件 HTML 可玩游戏、Godot、Aseprite、Tiled、LDtk |
 | **关键修复** | `v1.0.1` 挽救了 `40/42` 张偏暗/偏红 `#FF00FF` 顽固粉底旧图 |
 
-![Agent Sprite Forge v1.0.1 管线架构](/images/agent-sprite-forge-v101/arch_16x9.jpg)
+![Agent Sprite Forge v1.0.1 管线架构](/images/agent-sprite-forge-v101/arch_16x9.webp)
 
 ## 一、核心管线：先定调，再拆动作，坏帧只重画坏的
 

@@ -4,7 +4,7 @@ published: 2026-12-26
 description: "梳理 debpalash/VoiceStudio v0.6.3 的核心能力（克隆、设计、译配、听写、MCP）、跨平台硬件加速（CUDA/MPS/Vulkan/ROCm），以及容易忽略的默认模型权重 CC-BY-NC 非商用边界。"
 category: "热点拆解"
 tags: ["VoiceStudio", "AI语音", "开源项目", "声音克隆", "TTS"]
-image: "/images/voicestudio-v063/cover_16x9.jpg"
+image: "/images/voicestudio-v063/cover_16x9.webp"
 ---
 
 如果平时频繁做视频旁白、播客剪辑或跨语种译制，云端语音 API 按字计费、声音样本上传云端以及排队限速一直是绕不开的成本。截至 2026 年 12 月 25 日，GitHub 上的 **debpalash/VoiceStudio**（`v0.6.3`，发布于 2026-12-24）已累计 **135,539 Stars**、**15,191 Forks**（协议 `AGPL-3.0`），核心定位很直接：把声音克隆、音色设计、视频译配、实时听写与批量有声书全部搬到本地设备运行。
@@ -18,7 +18,7 @@ image: "/images/voicestudio-v063/cover_16x9.jpg"
 | **桌面平台** | Windows 10/11 x64、macOS 13.3+（Apple Silicon）、Linux x64（glibc 2.35+） |
 | **内置扩展** | REST API、MCP Server（支持 PIN 码局域网与 Tailscale Serve）、ACE Music |
 
-![VoiceStudio v0.6.3 本地语音全链路架构](/images/voicestudio-v063/arch_16x9.jpg)
+![VoiceStudio v0.6.3 本地语音全链路架构](/images/voicestudio-v063/arch_16x9.webp)
 
 ## 一、四个高频工作区与自动化能力
 

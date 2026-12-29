@@ -4,7 +4,7 @@ published: 2026-12-28
 description: "抛开宏大安全口号，用原料豁免权、恐惧定价权与规则锁门权三张权杖，复盘 Claude 掌门人达里奥·阿莫代伊在版权和解、巴拿马计划、安全叙事、军工合作与前沿限速条款背后的商业与权力账本。"
 category: "人物传记"
 tags: ["达里奥", "Anthropic", "Claude", "AI监管", "科技人物"]
-image: "/images/dario-amodei-bio/cover_16x9.jpg"
+image: "/images/dario-amodei-bio/cover_16x9.webp"
 ---
 
 硅谷科技巨头几乎都在争抢公开数据，也都在追求市场垄断。但在 2026 年底，为什么偏偏是 Anthropic 的掌门人达里奥·阿莫代伊（Dario Amodei），引爆了开发者社区强烈的抵制？
@@ -17,7 +17,7 @@ image: "/images/dario-amodei-bio/cover_16x9.jpg"
 | **② 恐惧定价权** | 把末日叙事变成道德溢价 | 2022 SBF/FTX 5 亿美元续命；2023-11 拒绝接管 OpenAI；绑定亚马逊/谷歌/Palantir；Opus 4 报告 | 对内凝聚团队，对外抬高信任溢价，对华盛顿赢得监管话语权 |
 | **③ 规则锁门权** | 用监管替自己锁死后来者 | 2025-09 封禁中资控股 >50% 企业；2026-11 上市后呼吁全行业限速；2026-12 Opus 5.6 条款 | 刚坐稳领先位置即限制竞争对手与开源社区使用工具辅助训练 |
 
-![达里奥三张权杖拆解图](/images/dario-amodei-bio/arch_16x9.jpg)
+![达里奥三张权杖拆解图](/images/dario-amodei-bio/arch_16x9.webp)
 
 ## 一、原料豁免权：把天价罚款变成低价买断
 

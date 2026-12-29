@@ -2,7 +2,7 @@
 title: "显存不够也能本地跑满血大模型：2.3 万星 Rust 推理引擎 Magnitude v0.3.43 实测与三层流式架构拆解"
 published: 2026-12-20
 description: "本地部署大模型最头疼显存爆满、云端 API 按次烧钱以及敏感文档上云。本周飙升 4,755 Star、总星标突破 23,042 的开源推理引擎 Magnitude（v0.3.43，Apache-2.0）把 GPU 显存、系统内存与只读 NVMe SSD 串成三层专家流式缓存，让 RTX 3060 12GB 跑 35B 达到 77 tok/s，单卡 RTX 5090 也能驱动 552B DeepSeek V4.1 Flash。本文包含 Windows 11 本机 SHA-256 与 PE32+ 导入表静态审计、仓库源码分布统计、官方全硬件基准汇总与客观适用边界。"
-image: /images/magnitude-local-llm/cover.jpg
+image: /images/magnitude-local-llm/cover.webp
 tags:
   - Magnitude
   - 本地大模型
@@ -107,7 +107,7 @@ category: 热点拆解
 
 ## 三、架构拆解：它凭什么不爆显存、也不伤 SSD？
 
-![Magnitude 三层流式推理架构](https://sereneoned.github.io/Serene/images/magnitude-local-llm/architecture.jpg)
+![Magnitude 三层流式推理架构](/images/magnitude-local-llm/architecture.webp)
 
 核心设计只有干净的四环：
 

@@ -4,7 +4,7 @@ published: 2026-12-28
 description: "为什么能生成 4K 电影画质的视频模型依然不懂玻璃杯掉地会碎？从像素预测的算力陷阱、潜空间状态转移公式 z(t)+a(t)→z(t+1)，到 Genie 3、Cosmos 与 V-JEPA 三条主流路线，一文理清世界模型的底层逻辑与现实边界。"
 category: "科普解说"
 tags: ["世界模型", "WorldModel", "具身智能", "V-JEPA", "手写科普"]
-image: "/images/world-model-whiteboard/cover_16x9.jpg"
+image: "/images/world-model-whiteboard/cover_16x9.webp"
 ---
 
 闭眼想一秒：一只玻璃杯从桌边滑下去，接下来会发生什么？不需要任何公式计算，人脑在 0.1 秒内就会预演完整结局——下坠、加速、撞到瓷砖、碎裂、水花溅开。
@@ -18,7 +18,7 @@ image: "/images/world-model-whiteboard/cover_16x9.jpg"
 | **动作与因果能力** | 主要依赖历史帧相关性续写 | 显式结合动作 `a(t)` 预测下一刻状态 `z(t+1)` |
 | **主要适用场景** | 影视短片、创意视觉生成 | 实时交互虚拟环境、自动驾驶、机器人规划 |
 
-![世界模型核心原理与 2026 三大路线](/images/world-model-whiteboard/arch_16x9.jpg)
+![世界模型核心原理与 2026 三大路线](/images/world-model-whiteboard/arch_16x9.webp)
 
 ## 一、829 万像素陷阱：为什么“画得像”不等于“懂物理”
 

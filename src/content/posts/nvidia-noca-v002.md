@@ -4,7 +4,7 @@ published: 2026-12-28
 description: "梳理 NVIDIA/NOCA v0.0.2（2026-12-23）的三层安全隔离架构、OSWorld/WebArena/MyPCBench 官方基准成绩、6 个官方实录任务及研究工具边界。"
 category: "热点拆解"
 tags: ["NVIDIA", "NOCA", "ComputerUse", "AIAgent", "开源项目"]
-image: "/images/nvidia-noca-v002/cover_16x9.jpg"
+image: "/images/nvidia-noca-v002/cover_16x9.webp"
 ---
 
 当 AI Agent 从“调用 API”跨入“直接操控桌面、浏览器和终端（Computer Use）”，两个现实问题立刻浮出水面：**误操作污染本机**，以及 **API 凭证暴露在 Agent 沙箱内**。截至 2026 年 12 月 25 日，**NVIDIA/NOCA**（`v0.0.2`，2026-12-23 发布，论文 `arXiv:2612.29645`）已在 GitHub 获得 **12,868 Stars**（`Apache-2.0`），给出了一套面向研究者与安全评估的三层隔离参考实现。
@@ -17,7 +17,7 @@ image: "/images/nvidia-noca-v002/cover_16x9.jpg"
 | **沙箱底座** | NVIDIA OpenShell（约束文件系统与网络访问） |
 | **论文与文档** | `arXiv:2612.29645` · `docs.nvidia.com/noca/docs/overview` |
 
-![NVIDIA NOCA v0.0.2 架构图](/images/nvidia-noca-v002/arch_16x9.jpg)
+![NVIDIA NOCA v0.0.2 架构图](/images/nvidia-noca-v002/arch_16x9.webp)
 
 ## 一、三层架构：把凭证留在沙箱之外
 

@@ -4,7 +4,7 @@ published: 2026-12-27
 description: "梳理 stablyai/orca v1.4.322（2026-12-24）的核心能力：Bots 入口、主从编排、隔离 Worktree、Chat/CLI 互切、SSH/云主机远端托管、iOS/Android 手机伴侣端与实际使用边界。"
 category: "热点拆解"
 tags: ["Orca", "AIAgent", "ClaudeCode", "Codex", "开源项目"]
-image: "/images/orca-v14/cover_16x9.jpg"
+image: "/images/orca-v14/cover_16x9.webp"
 ---
 
 当开发者开始同时使用 Claude Code、Codex、Grok 或 Cursor CLI 处理多个任务时，开满屏幕的终端窗口很快就会失控：上下文割裂、文件互相覆盖、笔记本合盖任务中断。截至 2026 年 12 月 25 日，GitHub 上的 **stablyai/orca**（`v1.4.322`，发布于 2026-12-24）已累计 **213,008 Stars**、**13,848 Forks**（`MIT` 协议），定位很明确：**Bots inside of your ADE**——让你用自己原有的订阅，在桌面、远端主机和手机上统一编排一整队 Agent。
@@ -17,7 +17,7 @@ image: "/images/orca-v14/cover_16x9.jpg"
 | **桌面平台** | macOS / Windows / Linux |
 | **移动端伴侣** | iOS App Store、Google Play、官方独立 Android APK（`android-v0.0.83`） |
 
-![Orca v1.4.322 多智能体 ADE 与远程协作架构](/images/orca-v14/arch_16x9.jpg)
+![Orca v1.4.322 多智能体 ADE 与远程协作架构](/images/orca-v14/arch_16x9.webp)
 
 ## 一、四个最核心的工作流改变
 

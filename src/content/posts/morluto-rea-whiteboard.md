@@ -4,10 +4,10 @@ published: 2026-12-31
 description: "单月暴涨 6.7 万星、总星数突破 50 万的 morluto/rea（Reverse Engineer Anything）到底靠什么走红？手写拆解其 170 项本地 MCP 逆向工具桥、36 类目标覆盖、三栏证据防幻觉规则及两条合规红线。"
 category: "热点拆解"
 tags: ["morluto/rea", "MCP", "逆向工程", "AI代理", "GitHub热点"]
-image: "/images/morluto-rea-whiteboard/cover_16x9.jpg"
+image: "/images/morluto-rea-whiteboard/cover_16x9.webp"
 ---
 
-![morluto/rea 本地 MCP 逆向工具桥与三栏证据机制](/images/morluto-rea-whiteboard/arch_16x9.jpg)
+![morluto/rea 本地 MCP 逆向工具桥与三栏证据机制](/images/morluto-rea-whiteboard/arch_16x9.webp)
 
 单月暴涨 **6.7 万星**，总星数突破 **50 万**。开源项目 `morluto/rea`（Reverse Engineer Anything）号称一行命令让 AI 看穿闭源软件的底层逻辑，在开发圈引发广泛讨论。
 

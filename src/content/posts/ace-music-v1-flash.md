@@ -2,7 +2,7 @@
 title: "本地免费 AI 写整首歌：ACE-Music V1 Flash v0.3.2 静态审计、4.4 秒流式出声解析与多显卡基准汇总"
 published: 2026-12-22
 description: "不想再为 AI 写歌每月交订阅费、等云端排队？开源音乐引擎 ACE-Music-V1-Flash（v0.3.2，Apache-2.0，6,633 Star）支持本地常驻推理、200 条离线预设、前缀锁定局部重生成与 SheetSage2 乐谱导出。RTX 5090 官方流式口径 4.4 秒先出前奏、24.1 秒完成约 3 分钟整首。本文区分本地静态审计与官方基准数据，完整记录 SHA-256、PE32+ 导入表、CLI 命令面与硬件门槛。"
-image: /images/ace-music-v1-flash/cover.jpg
+image: /images/ace-music-v1-flash/cover.webp
 tags:
   - ACE-Music
   - AI音乐
@@ -50,7 +50,7 @@ category: 热点拆解
 - **4.4 秒（首段出声 / Time to First Audio）**：点击生成后，因为采用 **30.72 秒流式窗口**边算边播，**4.4 秒**就可以从耳机里听到前奏和第一段旋律，不用干等到整首渲染完；
 - **24.1 秒（整首完工 / Full Song Done）**：后台继续把整首约 3 分钟的歌曲全部计算完成并落盘，总共只花了 **24.1 秒**，约合 **7.8× 实时速度**。
 
-![ACE-Music V1 Flash 架构与数据流图](/images/ace-music-v1-flash/architecture.jpg)
+![ACE-Music V1 Flash 架构与数据流图](/images/ace-music-v1-flash/architecture.webp)
 
 从整体架构看，它把编曲规划与音频合成拆成常驻多任务流水线：
 

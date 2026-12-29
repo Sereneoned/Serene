@@ -2,7 +2,7 @@
 title: "告别百兆臃肿客户端与会员限速！1.1 万星纯 C 远程桌面 TailRemote v2.3.1 实测：0.52 MB 浏览器直连 120fps"
 published: 2026-12-19
 description: "远程桌面软件动辄 100–200 MB Electron 客户端、绑定云端账号与会员限速。上线两周半飙升至 11,330+ Star 的 TailRemote（v2.3.1）用纯 C11 自研 TailRTC 与 TailHTTP 交出了另一种解法：Windows 安装包仅 0.52 MB、零第三方 DLL、任意浏览器直连 120fps。本文包含 Windows 11 本机 SHA-256 与 PE32+ 导入表审计回执、9 款远程桌面跨洲实测对比与完整源码拆解。"
-image: /images/tailremote-remote-desktop/cover.jpg
+image: /images/tailremote-remote-desktop/cover.webp
 tags:
   - TailRemote
   - 远程桌面
@@ -87,7 +87,7 @@ category: 热点拆解
 
 ## 三、架构拆解：0.52 MB 纯 C 怎么正面打赢 `libwebrtc`？
 
-![TailRemote 零中转点对点四段式架构](/images/tailremote-remote-desktop/architecture.jpg)
+![TailRemote 零中转点对点四段式架构](/images/tailremote-remote-desktop/architecture.webp)
 
 整个链路只有干净的四层，没有任何框架胶水：
 

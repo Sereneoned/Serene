@@ -2,7 +2,7 @@
 title: "刷过的抖音宝藏视频翻半天找不到？开源纯本地只读工具，让 AI 一句话秒搜观看历史、理清吃灰收藏夹、离线转语音私信！"
 published: 2026-12-13
 description: "上周刷到一个超好用的教程或探店视频，忘了点赞也忘了博主叫啥，在观看历史里划到手酸都找不到？开源纯本地只读工具 douyin-readonly-mcp，给你的 AI 装上抖音记忆大脑：一句话找回刷过的视频、自动把吃灰几百条的收藏夹分类汇总、本地离线把长语音私信转文字，关掉抖音客户端也能查好友备注与粉丝团，代码里压根没写发消息和点赞接口！"
-image: /images/douyin-readonly-mcp/cover.jpg
+image: /images/douyin-readonly-mcp/cover.webp
 tags:
   - 抖音
   - MCP
@@ -66,7 +66,7 @@ AI 会直接从你同步到本地的观看历史与桌面端浏览记录里做�
 
 这也是我在设计 `douyin-readonly-mcp` 时把安全边界写死在架构里的原因——整套系统采用**双层纯本地只读架构**：
 
-![双层纯本地只读架构：不改客户端、不偷 Cookie、零写入接口](/images/douyin-readonly-mcp/architecture.jpg)
+![双层纯本地只读架构：不改客户端、不偷 Cookie、零写入接口](/images/douyin-readonly-mcp/architecture.webp)
 
 ### 第一层：纯 Python 离线直读抖音桌面端本地存储（`local_disk.py`）
 

@@ -4,10 +4,10 @@ published: 2026-12-31
 description: "从系统 1 秒答到系统 2 草稿纸，再到把验证过的思考轨迹蒸馏进 7B/32B 小模型：一文讲透推理时计算（Test-Time Compute）、模型蒸馏、2026 闭源巨头协议博弈与混合路由落地边界。"
 category: "科普解说"
 tags: ["推理时计算", "模型蒸馏", "DeepSeek-R1", "AI科普", "手写科普"]
-image: "/images/distillation-testtime-whiteboard/cover_16x9.jpg"
+image: "/images/distillation-testtime-whiteboard/cover_16x9.webp"
 ---
 
-![推理时计算与模型蒸馏机制拆解](/images/distillation-testtime-whiteboard/arch_16x9.jpg)
+![推理时计算与模型蒸馏机制拆解](/images/distillation-testtime-whiteboard/arch_16x9.webp)
 
 为什么一台桌面电脑就能跑的 **32B 开源小模型**，数学和代码能力能逼近顶级旗舰，而且算力账单还能直接砍掉 **80% 到 96%**？
 

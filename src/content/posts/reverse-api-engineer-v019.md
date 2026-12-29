@@ -4,7 +4,7 @@ published: 2026-12-30
 description: "梳理 kalil0321/reverse-api-engineer v0.19.0（2026-12-23）的三种模式、10 语言客户端/CLI/MCP 生成、本地 --isolated Ollama 脱敏隔离机制及平台与合规边界。"
 category: "热点拆解"
 tags: ["MCP", "API", "AIAgent", "Ollama", "开源项目"]
-image: "/images/reverse-api-engineer-v019/cover_16x9.jpg"
+image: "/images/reverse-api-engineer-v019/cover_16x9.webp"
 ---
 
 开发自动化脚本时，最耗时的机械劳动往往是打开浏览器 DevTools、过滤接口、一条条复制 cURL 再手拼类型化客户端。截至 2026 年 12 月 25 日，**kalil0321/reverse-api-engineer**（`v0.19.0`，2026-12-23 发布）已在 GitHub 获得 **11,106 Stars**、**1,034 Forks**（`MIT` 协议，官网 `https://reverseapi.dev`），直接把“浏览公开网页”变成“生成 10 语言类型化客户端 + 可选 CLI 与 MCP Server”。
@@ -17,7 +17,7 @@ image: "/images/reverse-api-engineer-v019/cover_16x9.jpg"
 | **支持后端（SDK）** | `claude`、`opencode`、`codex`、`cursor`、`copilot`、`hermes`、`agy`、`antigravity` |
 | **新核心特性** | `--isolated` 本地 Ollama 脱敏、`generate_cli` / `generate_mcp`、`sdk: "agy"` |
 
-![reverse-api-engineer v0.19.0 架构图](/images/reverse-api-engineer-v019/arch_16x9.jpg)
+![reverse-api-engineer v0.19.0 架构图](/images/reverse-api-engineer-v019/arch_16x9.webp)
 
 ## 一、三模式与“三合一”产物
 
