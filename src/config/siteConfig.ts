@@ -5,13 +5,20 @@ import type {
 } from "@/types/textureConfig";
 import { withUserConfig } from "../utils/config-overlay.ts";
 
+const _buildEnv = (
+	globalThis as { process?: { env?: Record<string, string | undefined> } }
+).process?.env;
+const _siteUrl =
+	_buildEnv?.SHIRONE_SITE_URL || "https://sereneoned.github.io/Serene/";
+const _basePath = _buildEnv?.SHIRONE_BASE_PATH || "/Serene/";
+
 /**
  * 站点核心配置：标题 / 语言 / 主题色（HCT 动态配色）/ 横幅 / 目录 / 进度条 / favicon。
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://sereneoned.github.io/Serene/",
-	base: "/Serene/",
+	site: _siteUrl,
+	base: _basePath,
 	title: "Serene",
 	subtitle: "A Material 3 anime blog",
 	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
